@@ -1,5 +1,7 @@
-
+#My College
 # KLE TECHNOLOGICAL University
+
+![KLE TECHNOLOGICAL UNIVERSITY](https://github.com/Amruta-kabade/Demo1/blob/master/kletech.jfif)
 
 SL.NO|USN|NAME
 -----|---|----
